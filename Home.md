@@ -23,9 +23,9 @@ Para generar la contraseña, debes leer y aceptar nuestro aviso legal:
 
 !) En este acto me identifico con INTELBRAS, para utilizar el código secreto (contraseña) necesario para acceder a 
 los equipos INTELBRAS. 
-2) Declaro tener conocimiento de que: - La contraseña es personal e intransferible - Es mi responsabilidad la custodia,
- secreto y uso de la contraseña -
-Los servicios realizados en los equipos INTELBRAS utilizando mi contraseña son mi responsabilidad.
+2) Declaro tener conocimiento de que: - La contraseña es personal e intransferible - Es mi responsabilidad la
+custodia,  secreto y uso de la contraseña - Los servicios realizados en los equipos INTELBRAS utilizando
+ mi contraseña son mi responsabilidad.
 
 ¿Acepta nuestro término de restablecimiento de contraseña?
 1. Acepto, quiero mi contraseña.
