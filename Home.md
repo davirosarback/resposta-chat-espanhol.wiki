@@ -33,5 +33,5 @@ Los servicios realizados en los equipos INTELBRAS utilizando mi contraseña son 
 ### Algo mais?
 
 ```
-¿Hay algo más en lo que pueda ayudarte en este momento?
+¿Hay algo más en lo que puedo ayudarte en este momento?
 ```
