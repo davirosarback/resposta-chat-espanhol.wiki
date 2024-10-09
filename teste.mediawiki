@@ -1,0 +1,242 @@
+<accesscontrol>Colaborador</accesscontrol>
+<!--NOME DO PRODUTO-->
+<div style="font-size:400%; color:#00b26b">[[Arquivo:TMR-100px.png|100px|link=TMR]] MoovSec</div>
+
+<!--DESCRIÇÃO DO PRODUTO-->
+<br>
+<div>
+{|width="100%" cellpadding="2" cellspacing="0" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00b26b; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 140%; border: 0px solid #000000; text-align: left; padding-left: 2px; -moz-border-radius:5px; color:#ffffff" colspan="3" | Descrição</div>
+|-
+|style="vertical-align:top;border:1px solid #00b26b;"|
+<div>
+<!--Código: <html><a href="http://item.intelbras.com.br/SitePages/Cadastro%20de%20Item.aspx?coditem=4581077" target="_blank">4581077</a></html>
+
+Part-Number: <html><a href="https://www.dahuasecurity.com/products/All-Products/Mobile/Mobile/Mobile-Analog-Products/Mobile-DVRs/MXVR1004-GFWI" target="_blank">MXVR1004-GFWI</a></html>-->
+
+Status: Ativo
+
+<!--Substituto: (Caso obsoleto)-->
+</div>
+|}
+<br/>
+
+<!--SOFTWARES-->
+{|width="100%" cellpadding="2" cellspacing="0" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00b26b; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 140%; border: 0px solid #000000; text-align: left; padding-left: 2px; -moz-border-radius:5px; color:#ffffff" colspan="3" | Softwares
+|}
+<div style="overflow: auto; width: 100%; border:0px">
+{| class="wikitable" style="width:100%"
+|-
+! Instalador base !! Patch de atualização !! Changelog
+|-
+| <html><a href="https://drive.google.com/file/d/1v53xCBSBQZgPJv6TXwliSA83ft5OnBBz/view" target="_blank">1.0.1 (Pendente)</a></html> || N/A || Versão de lançamento.
+|-
+| <html><a href="https://drive.google.com/file/d/1SaFbEGvEsf_eiTvxND0lEih7t300J862/view" target="_blank">1.1.0 (Pendente)</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-v1.1.0-15dda760e52fe0a2776f1d5d6913a988.gz" target="_blank">1.1.0</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/8/81/Changelog_MoovSec_v1.1.0.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://drive.google.com/file/d/1iG73c_32QpRWGwXMYSnOuZuCYQOV671l/view" target="_blank">1.2.0 (Pendente)</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-v1.2.0-af045f153cdfdd2bdfdb8eae82257f43.gz" target="_blank">1.2.0</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/4/44/Changelog_MoovSec_v1.2.0_compressed.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://drive.google.com/file/d/1h31oiH4n61P9demfAkoB5-u0ImZ3duQm/view" target="_blank">1.2.1 (Pendente)</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-1.2.1-6175b784fde0a74f4589181b0dafdbaf.gz" target="_blank">1.2.1</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/f/f6/Changelog_MoovSec_v1.2.1.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://drive.google.com/file/d/1Bu8I_ig25Q8NDxw63-5LN0UWOHDkTuDd/view" target="_blank">1.3.0 (Pendente)</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-v1.3.0-3bebc83f338969832ff09f023db4183f.gz" target="_blank">1.3.0</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/0/0f/Changelog_MoovSec_v1.3.0.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://drive.google.com/file/d/1kAEJEqCKdDjafPxEi0YUFRT2g68G0SkK/view" target="_blank">1.3.1 (Pendente)</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-v1.3.1-e84f2101f3b2473efb00591887e7f2d5.gz" target="_blank">1.3.1</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/f/fe/Changelog_MoovSec_v1.3.1.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-BASELINE-V1/prod/MOOVSEC-BASELINE-V1-v1.4.0-77f4439ff8fa9df3b89b9bfd5753619f.gz" target="_blank">1.4.0</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-v1.4.0-28046be6174ec29c80fc311334ef7633.gz" target="_blank">1.4.0</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/0/0d/Changelog_MoovSec_v1.4.0.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-BASELINE-V1/prod/MOOVSEC-BASELINE-V1-1.4.1-d70b6b7569ae210fbec8c24c28d1365d.gz" target="_blank">1.4.1</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-v1.4.1-6c8a3cab25909f3008ca795da1d17d52.gz" target="_blank">1.4.1</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/8/8c/Changelog_MoovSec_v1.4.1.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-BASELINE-V1/prod/MOOVSEC-BASELINE-V1-1.5.0-c80d4edeccd5788679426efd1ccb5cc6.gz" target="_blank">1.5.0</a></html> || <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-1.5.0-faae924bfe62c0657029a1b445563a49.gz" target="_blank">1.5.0</a></html> || <html><a href="http://linhafuture.intelbras.com.br/images/b/ba/Changelog_MoovSec_v1.5.0.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-BASELINE-V1/prod/MOOVSEC-BASELINE-V1-1.5.1-f2ea93f4389f62c7f7f81c94ac86097e.gz" target="_blank">1.5.1</a></html> || <html><a href="http://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-1.5.1-af9432c94488bbc61342bb5c4bd1b075.gz" target="_blank">1.5.1</a></html> || <html><a href="https://linhafuture.intelbras.com.br/images/d/d8/Changelog_MoovSec_v1.5.1.pdf" target="_blank">Changelog completo.</a></html>
+|-
+| <html><a href="https://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-BASELINE-V1/prod/MOOVSEC-BASELINE-V1-1.6.0-b42df09078e5653c9ab44d29cb57e0ea.gz" target="_blank">1.6.0</a></html> || <html><a href="http://cronos.intelbras.com.br/download/MOOVSEC/MOOVSEC-UPDATE-V1/prod/MOOVSEC-UPDATE-V1-1.6.0-95cb873ea46d754f06cf6510dda5a092.gz" target="_blank">1.6.0</a></html> || <html><a href="https://linhafuture.intelbras.com.br/images/e/ee/Changelog_MoovSec_v1.6.0.pdf" target="_blank">Changelog completo.</a></html>
+|-
+|}
+</div>
+<br>
+
+<!--DOCUMENTAÇÕES TÉCNICAS-->
+<div>
+{|width="100%" cellpadding="2" cellspacing="0" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00b26b; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 140%; border: 0px solid #000000; text-align: left; padding-left: 2px; -moz-border-radius:5px; color:#ffffff" colspan="3" | Documentações Técnicas</div>
+|-
+|style="vertical-align:top;border:1px solid #00b26b;"|
+<div>
+<html><a href="https://www.intelbras.com/pt-br/ajuda-download/download/software-de-gestao-e-videomonitoramento-de-frotas-moovsec" target="_blank">Página Site</a></html> <br>
+<html><a href="http://moovsec.intelbras.com.br:3090/" target="_blank">Manual (Web)</a></html> <br>
+<html><a href="http://moovsec.intelbras.com.br:5050/" target="_blank">API (Web)</a></html> <br>
+<html><a href="https://linhafuture.intelbras.com.br/images/0/09/Comparativo_Intelbras_MoovSec_vs_iFleet_2.pdf" target="_blank">Comparativo: MoovSec x iFleet 2</a></html> <br>
+</div>
+|}
+<br>
+<!--BASE DE CONHECIMENTO->
+<div>
+{|width="100%" cellpadding="2" cellspacing="0" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00b26b; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 140%; border: 0px solid #000000; text-align: left; padding-left: 2px; -moz-border-radius:5px; color:#ffffff" colspan="3" | Base de Conhecimento</div>
+|-
+|style="vertical-align:top;border:1px solid #00b26b;"|
+<div>
+<section end=chapter1/>
+<html><a href="http://linhafuture.intelbras.com.br/index.php/Gravadores_/_Opera%C3%A7%C3%A3o_/_Faixa_de_Aten%C3%A7%C3%A3o" target="_blank">Gravador não exibe a faixa de Atenção quando detectada uma face não cadastrada no banco de faces</a></html>
+<section begin=chapter1/>
+<html><a href="http://linhafuture.intelbras.com.br/index.php/Limita%C3%A7%C3%A3o_de_detec%C3%A7%C3%A3o_de_face_e_reconhecimento_facial" target="_blank">Limitação de Reconhecimento Facial e Detecção Facial conforme resolução da câmera</a></html>
+</div>
+|}
+<br>-->
+
+<!--INFORMAÇÕES EXTRAS-->
+<div>
+{|width="100%" cellpadding="2" cellspacing="0" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00b26b; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 140%; border: 0px solid #000000; text-align: left; padding-left: 2px; -moz-border-radius:5px; color:#ffffff" colspan="3" | Informações Extras</div>
+|}
+<div class="toccolours mw-collapsible mw-collapsed" >
+<span style="color:#00b26b;">'''Tabela de atualizações do Server'''</span><br/>
+<div class="mw-collapsible-content">
+{| class="wikitable"
+|-
+! Deseja atualizar para !! Necessita da versão
+|-
+| v1.0.1 || Base
+|-
+| v1.1.0 || v1.0.1
+|-
+| v1.2.0 || v1.0.1, v1.1.0
+|-
+| v1.2.1 || v1.2.0
+|-
+| v1.3.0 || v1.2.1
+|-
+| v1.3.1 || v1.3.0
+|}
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" >
+<span style="color:#00b26b;">'''Acesso externo de interface web do Moovsec Server Manager'''</span><br/>
+<div class="mw-collapsible-content"> 
+Para acesso externo do gerenciador do servidor Moovsec, é necessario que as portas padrão Http 8080 & 5005 estejam abertas para acesso externo <br>
+* Obs: A porta 5005 não é apresentada na listagem de portas do script de configuração ou status do servidor, porem é uma porta interativa usada pela API do Moovsec para login. Caso não esteja disponível para comunicação externa, será possível acessar a interface web do server manager, porém não conseguirá fazer login.
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" >
+<span style="color:#00b26b;">'''Comandos de ajuda'''</span><br/>
+<div class="mw-collapsible-content">
+{| class="wikitable"
+|-
+! Função !! Comando
+|-
+| Download do arquivo do Cronos direto no servidor || '''wget ''[URL]''''' (pode ser necessário ter que configurar o DNS da máquina antes)
+|-
+| Extração dos arquivos de instalação/atualização (1.4.1 ou superior) || '''gzip -d -c ''[nome do arquivo]'' <nowiki>|</nowiki> tar -xv''' ou '''tar -xf ''[nome do arquivo]''''' ou '''tar -xzvf ''[nome do arquivo]'''''
+|-
+| Verificar diretório de instalação do MoovSec || '''find / -name listCurrentConfigs.sh'''
+|-
+| Verificar status do firewall UFW do Linux || '''ufw status''' (<html><a href="https://help.ubuntu.com/community/UFW" target="_blank">página com mais comandos do UFW</a></html>)
+|-
+| Verificar status do firewall Firewalld do Linux || '''systemctl status firewalld.service''' (<html><a href="https://www.inmotionhosting.com/support/security/how-to-stop-and-disable-firewalld/" target="_blank">página com mais comandos do Firewalld</a></html>)
+|-
+| Verificar se há suporte AVX na CPU || '''grep avx /proc/cpuinfo''' ou '''lscpu <nowiki>|</nowiki> grep avx'''
+|-
+| Verificar consumo dos processos em tempo real || '''htop'''
+|-
+| Verificar SO || '''cat /etc/os-release'''
+|-
+| Verificar CPU || '''lscpu'''
+|-
+| Verificar RAM || '''cat /proc/meminfo'''
+|-
+| Verificar infos do disco da pasta atual || '''df -h .'''
+|-
+| Verificar logs de algum serviço do MoovSec || '''docker logs ''[nome do serviço]'''''
+|-
+| Verificar logs do iot_handler para verificar comunicação com o ID do MDVR || '''docker logs moovsec_iot_handler -f -n 300 <nowiki>|</nowiki> grep ''[ID do dispositivo]'''''
+|-
+| Listar os containers || '''docker ps -a'''
+|-
+| Apagar o container || '''docker remove ''[ID do container]'''''
+|-
+| Verificar se certa posta está em uso na rede || '''netstat -tuln <nowiki>|</nowiki> grep :''[porta]'''''
+|-
+| Recuperar a senha de login no Client || '''moovsec auth reset moovsec'''
+|-
+| Recuperar a senha de login no Server Manager || '''moovsec auth reset server-manager admin'''
+|-
+| Recriar todos os containers do MoovSec (dentro do diretório de instalação) || '''docker compose --env-file .env -f ./moovsec-docker-compose.yml down''' <br> '''docker compose --env-file .env -f ./moovsec-docker-compose.yml up -d'''
+|-
+|}
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" >
+<span style="color:#00b26b;">'''Senha padrão admin'''</span><br/>
+<div class="mw-collapsible-content">
+'''Até 1.5.1:'''
+* Client: 123456 ou 3OfoprewrUjus75.<br>
+* Server Manager: ksMK77D05DqGDc. 
+<br>
+A partir da 1.6.0 ambas as senhas passam a ser aleatórias para cada nova instalação da base. As senhas são informadas assim que a instalação da base é finalizada, conforme abaixo: <br>
+[[Arquivo:Senha moovsec 1.png|1000px|centro]]
+<br>
+Para ver a senha de login atual, mesmo após alteração da senha, pode-se acessar a página raiz de instalação do MoovSec e ler o conteúdo do arquivo .env, filtrando pela tag de cada item que deseja visualizar, utilizar os seguintes comandos:
+
+* Senha de login do Client: '''grep 'ADMIN_PASSWORD' .env''' <br>
+* Senha de login do Server Manager:  '''grep 'SERVER_MANAGER_PASSWORD' .env''' <br>
+
+Conforme abaixo:
+
+[[Arquivo:Senha moovsec 2.png|1000px|centro]]
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" >
+<span style="color:#00b26b;">'''Não envia notificação por e-mail'''</span><br/>
+<div class="mw-collapsible-content">
+A partir da versão 1.4.0 o MoovSec consegue enviar notificações de eventos por e-mail. Caso esse envio não esteja funcionando, primeiro certifique-se de que as configurações de e-mail do servidor foram feitas corretamente. <br>
+
+Cabe frisar que não poderá ser utilizado o e-mail padrão da Intelbras (que já aparece na instalação do MoovSec) para realizar o envio dessas notificações, portanto o usuário precisará configurar o seu próprio servidor de e-mails na aplicação. <br>
+
+Caso continue sem funcionar, acesse a pasta aonde constam os arquivos do patch de atualização e utilize o comando '''sudo cp moovsec-docker-compose.yml ../../moovsec-docker-compose.yml''' para copiar o arquivo '''moovsec-docker-compose.yml''' que está dentro da pasta com os demais arquivos do patch de atualização para dentro da pasta raiz do instalador da versão base. Reinicie os serviços e teste o envio do e-mail novamente. <br>
+
+Este problema deverá ocorrer apenas em casos aonde foi realizado o patch de atualização para a versão 1.4.0. Por exemplo, atualização da versão 1.3.1 para a 1.4.0. Para instalações do zero utilizando a base da 1.4.0, este problema não deverá ocorrer.
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" >
+<span style="color:#00b26b;">'''Portas da aplicação'''</span><br/>
+<div class="mw-collapsible-content">
+{| class="wikitable"
+|-
+! Portas !! Protocolo !! Função/serviço
+|-
+| 3478 e 3479 <br> 49160-49200 || TCP/UDP <br> UDP || Áudio bidirecional
+|-
+| 8080/8443 <br> 5005  || TCP || Página do MoovSec Server Manager
+|-
+| 12050  || TCP || SDK dos gravadores iFleet 2, para abrir a interface web deles pelo MoovSec (1.6.0 ou superior)
+|-
+|}
+</div>
+</div>
+<br>
+
+<!--FOTOS-->
+<div>
+{|width="100%" cellpadding="2" cellspacing="0" style="vertical-align: top; background-color:#ffffff; -moz-border-radius:10px;"
+|style="background-color: #00b26b; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 140%; border: 0px solid #000000; text-align: left; padding-left: 2px; -moz-border-radius:5px; color:#ffffff" colspan="3" | Imagens</div>
+|-
+|style="vertical-align:top;border:1px solid #00b26b;"|
+<div>
+<gallery align:center;>
+MoovSec_1.png|<span style="color:#00b26b;"></span>
+MoovSec_2.png|<span style="color:#00b26b;"></span>
+MoovSec_3.png|<span style="color:#00b26b;"></span>
+MoovSec_4.png|<span style="color:#00b26b;"></span>
+MoovSec_5.png|<span style="color:#00b26b;"></span>
+MoovSec_6.png|<span style="color:#00b26b;"></span>
+MoovSec_7.png|<span style="color:#00b26b;"></span>
+</gallery>
+</div> 
+|}
+<br>
