@@ -37,3 +37,9 @@ custodia,  secreto y uso de la contraseña - Los servicios realizados en los equ
 ```
 ¿Hay algo más en lo que puedo ayudarte en este momento?
 ```
+
+
+
+
+### Defense IA - Módulo de Estacionamento
+![image](https://github.com/user-attachments/assets/2ea797f7-130d-4577-9844-5c2abe8dd902)
