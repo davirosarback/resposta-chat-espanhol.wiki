@@ -17,6 +17,12 @@ Cargo:
 Modelo del producto que necesita el soporte:
 ```
 
+### Sem contato
+
+```
+Devido à ausência de contato, o seu diálogo será encerrado. Por gentileza, nos contate novamente para prosseguir com seu atendimento.
+```
+
 ### Termo de Senha
 ```
 Para generar la contraseña, debes leer y aceptar nuestro aviso legal:
