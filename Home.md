@@ -20,7 +20,9 @@ Modelo del producto que necesita el soporte:
 ### Sem contato
 
 ```
-Devido à ausência de contato, o seu diálogo será encerrado. Por gentileza, nos contate novamente para prosseguir com seu atendimento.
+Por falta de interaccion se finalizara su atendimento. 
+Cualquier duda adicional estamos a su disposicion 😀
+
 ```
 
 ### Termo de Senha
