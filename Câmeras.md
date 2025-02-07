@@ -1,10 +1,3 @@
----
-title: "Función Internet Explorer en Windows 11"
-description: "Tutorial técnico para configurar el modo Internet Explorer en Microsoft Edge."
-date: "2025-02-07"
-tags: ["Windows 11", "Internet Explorer", "Microsoft Edge", "Configuración"]
----
-
 # Función Internet Explorer en Windows 11
 
 ## Introducción
