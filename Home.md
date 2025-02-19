@@ -49,5 +49,23 @@ custodia,  secreto y uso de la contraseña - Los servicios realizados en los equ
 
 
 
-### Defense IA - Módulo de Estacionamento
-![image](https://github.com/user-attachments/assets/2ea797f7-130d-4577-9844-5c2abe8dd902)
+### Defense IA - Treinamento/Apresentação
+
+```
+Neste treinamento de portfólio, será abordado perguntas que respondem para que é o produto, 
+benefícios e aplicações possíveis, bem como a utilização de argumentos para facilitar a venda do mesmo.
+
+Link do treinamento: https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby9jdXJzb3Nfdmlldy5hc3AmQ3Vyc29JRD02MjY4Jmt0X2RpZGF4aXM9dG9w
+
+```
+
+### Protocolo de Reparo
+```
+Para darmos continuidade ao processo de reparo, precisamos das seguintes informações:
+
+Nome e contato do responsável
+Endereço completo para envio/recebimento
+Número de Série (NS) do produto
+Nota Fiscal (NF) do produto
+Com esses dados, abriremos o protocolo de reparo e você receberá um e-mail com todas as instruções e o passo a passo do processo.
+```
