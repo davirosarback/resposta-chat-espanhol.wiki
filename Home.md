@@ -67,5 +67,6 @@ Nome e contato do responsável
 Endereço completo para envio/recebimento
 Número de Série (NS) do produto
 Nota Fiscal (NF) do produto
-Com esses dados, abriremos o protocolo de reparo e você receberá um e-mail com todas as instruções e o passo a passo do processo.
+Com esses dados, abriremos o protocolo de reparo e você receberá um e-mail com todas as instruções e 
+o passo a passo do processo.
 ```
