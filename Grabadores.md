@@ -1,5 +1,3 @@
-#### Gravadores
-
 ### Modos de Red
 
 - **Tarjeta de Red Única (Single NIC)**: La tarjeta de red actual funciona de manera independiente. Si la tarjeta de red se desconecta, el dispositivo quedará fuera de línea.  
@@ -10,7 +8,7 @@
 
 Los dispositivos con un solo puerto Ethernet no admiten esta función.  
 
-### **Miembro de NIC (NIC Member)**  
+**Miembro de NIC (NIC Member)**  
 Cuando el modo de red esté configurado como **Tolerancia a Fallos** o **Balanceo de Carga**, es necesario marcar la opción para vincular las tarjetas de red.  
 - Asegúrese de que al menos dos tarjetas de red estén instaladas.  
 - Las tarjetas de red que utilizan diferentes puertos, como un puerto óptico y un puerto eléctrico, no pueden vincularse entre sí.  
