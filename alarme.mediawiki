@@ -1,0 +1,24 @@
+{| class="wikitable" style="text-align:center;"
+! Tipo !! Cabo !! Descrição
+|-
+| rowspan="6"| '''Saídas de Alarme''' || style="background-color:#A52A2A; color:white;" | ALARM_NO1 || rowspan='2'| Contato seco
+|-
+| style="background-color:#008000; color:white;" | ALARM_COM1
+|-
+| style="background-color:#FFFFFF; color:black;" | ALARM_NO2 || rowspan='2'| Opto-acoplador
+|-
+|-
+| style="background-color:#90EE90; color:black;" | ALARM_COM2
+|-
+| style="background-color:#FF0000; color:white;" | ALARM_NO3 || rowspan='2'| Opto-acoplador
+|-
+| style="background-color:#000000; color:white;" | ALARM_COM3
+|-
+| rowspan="4" | '''Entradas de Alarme''' || style="background-color:#0000FF; color:white;" | ALARM_IN1 || Entrada 1
+|-
+| style="background-color:#FFFFFF; color:black;" | ALARM_IN2 || Entrada 2
+|-
+| style="background-color:#FFFF00; color:black;" | ALARM_IN3 || Entrada 3
+|-
+| style="background-color:#808080; color:white;" | ALARM_IN_GND || GND
+|}
